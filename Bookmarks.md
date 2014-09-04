@@ -1,8 +1,11 @@
 Surprise! This lets you mark a spot so that you can come back to it later!
 
 Toggle Bookmark: **f3(mac)** or **f11(windows/linux)**
+
 Toggle Bookmark with mnemonic: **alt+f3(mac)** or **ctrl+f11(windows/linux)**
+
 Show Bookmark: **cmd+f3(mac)** or **shift+f11(windows/linux)**
+
 Do you have another keymap? Look up the shortcuts to the right of this menu: **Navigate → Bookmarks**
 
 Additional tips:
