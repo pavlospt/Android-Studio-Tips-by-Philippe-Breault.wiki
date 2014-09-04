@@ -1,8 +1,8 @@
-Look up the shortcut to the right of this menu: Edit → Find → Highlight Usages in File
+Look up the shortcut to the right of this menu: **Edit → Find → Highlight Usages in File**
 
 This will highlight every occurrence of a symbol in the current file. This is more than some simple pattern matching, it will actually understand the current scope and  only highlight what is relevant.
 
-You can then navigate up or down using the shortcuts from Edit → Find → Find Next/Previous
+You can then navigate up or down using the shortcuts from **Edit → Find → Find Next/Previous**
 
 Additional tips:
  - Highlighting a "return" or a "throw" statement in a method will also highlight all the exit points of the method.
