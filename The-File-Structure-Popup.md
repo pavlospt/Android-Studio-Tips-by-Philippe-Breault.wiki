@@ -4,8 +4,8 @@ Additional tips:
  - You can use camel-case matching when typing to filter the list. Example: typing "oCr" would find "onCreate"
  - You can toggle a checkbox to also show anonymous classes. It could be useful in some cases like if you want to go directly to the onClick method in an OnClickListener.﻿
 
-OSX: cmd+f12
-Windows/Linux:ctrl+f12 
-Other Keymap: Look up the shortcut to the right of this menu: Navigate → File Structure
+OSX: **cmd+f12**
+Windows/Linux: **ctrl+f12 **
+Other Keymap: Look up the shortcut to the right of this menu: **Navigate → File Structure**
 
 ![](https://lh6.googleusercontent.com/-oU5M7gpIox0/U-38k3PKTbI/AAAAAAAAMvY/FtzUQhfhvIc/w326-h297-no/03-filestructure.gif)
