@@ -1,5 +1,5 @@
-Look up the shortcut to the right of these menus: Navigate → Next Method and Navigate → Previous Method
-Chances are that it will be ctrl+up/down on a Mac and alt+up/down on Windows and Linux.
+Look up the shortcut to the right of these menus: **Navigate → Next Method and Navigate → Previous Method**
+Chances are that it will be **ctrl+up/down** on a Mac and **alt+up/down** on Windows and Linux.
 
 This wil move your cursor to the name of the next method or class in the current file.
 
