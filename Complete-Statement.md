@@ -8,7 +8,7 @@ Additional Tip:
  - If a statement is already completed, it will go to the next line even if you are not at the last character of the current line.
 
 Shortcut: 
- - Mac: Cmd+Shift+Enter
- - Windows/Linux: Ctrl-Shift-Enter﻿
+ - Mac: **Cmd+Shift+Enter**
+ - Windows/Linux: **Ctrl-Shift-Enter﻿**
 
 ![](https://lh6.googleusercontent.com/-oZeWSimrvoU/VAWr5QoA-oI/AAAAAAAANQE/0LxL0LkN8Jw/w281-h124-no/16-completestatement.gif)
