@@ -3,10 +3,10 @@ The most useful shortcuts IMHO are to open in the project structure or in your f
 
 Note that each action is prefixed by a number or a letter, this is the shortcut to invoke it quickly.
 
-Usually, I'll go Alt+F1 then Enter to open in the project view and Alt+F1+ to reveal the file in Finder on the Mac.
+Usually, I'll go **Alt+F1** then **Enter** to open in the project view and **Alt+F1+** to reveal the file in Finder on the Mac.
 
 You can invoke this from a file or directly from the project view.
 
-Shortcut: Alt+F1﻿
+Shortcut: **Alt+F1﻿**
 
 ![](https://lh5.googleusercontent.com/-MFV8-JsmzSU/VAmquOrEs8I/AAAAAAAANT0/_2TV_0RGtgg/w449-h337-no/19-select-in.gif)
