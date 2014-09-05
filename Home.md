@@ -5,3 +5,5 @@ Welcome to the Android-Studio-Tips-by-Phillipe-Breault wiki!
 I will keep updating this repository with every new Tip.
 
 Stay tuned !!
+
+Credits to: [Philippe Breault](https://plus.google.com/u/0/+PhilippeBreault)
