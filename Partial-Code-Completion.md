@@ -4,4 +4,4 @@ E.g., if you want to autocomplete "this.setBackgroundColor", you could go "this.
 
 Shortcut: Autocomplete + partial match
 
-https://lh3.googleusercontent.com/-kRMLSbY96I0/VGs88-YgQtI/AAAAAAAAPBw/-ff1zPWe5t0/w1012-h562/70-partialcodecompletion.gif
+![](https://lh3.googleusercontent.com/-kRMLSbY96I0/VGs88-YgQtI/AAAAAAAAPBw/-ff1zPWe5t0/w1012-h562/70-partialcodecompletion.gif)
